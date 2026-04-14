@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <style>
+        .para { position: absolute; width: 300px; padding: 10px; border: 2px solid #000; transition: 0.3s; }
+        #para1 { top: 100px; left: 200px; background: lightblue; z-index: 1; }
+        #para2 { top: 140px; left: 220px; background: lightgreen; z-index: 2; }
+        #para3 { top: 180px; left: 240px; background: lightcoral; z-index: 3; }
+    </style>
+</head>
+<body>
+    <div class="para" id="para1" onmouseover="depth(this, 10)" onmouseout="depth(this, 1)">Paragraph 1</div>
+    <div class="para" id="para2" onmouseover="depth(this, 10)" onmouseout="depth(this, 2)">Paragraph 2</div>
+    <div class="para" id="para3" onmouseover="depth(this, 10)" onmouseout="depth(this, 3)">Paragraph 3</div>
+
+    <script>
+        function depth(el, z) {
+            el.style.zIndex = z;
+        }
+    </script>
+</body>
+</html>
